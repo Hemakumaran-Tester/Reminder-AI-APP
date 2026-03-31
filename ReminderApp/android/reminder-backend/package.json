@@ -1,0 +1,25 @@
+{
+  "name": "reminder-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@notifee/react-native": "^9.1.8",
+    "axios": "^1.13.6",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mysql2": "^3.20.0",
+    "node-cron": "^4.2.1",
+    "openai": "^6.31.0",
+    "react-native-tts": "^4.1.1",
+    "react-native-voice": "^0.3.0"
+  }
+}

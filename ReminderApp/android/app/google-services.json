@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "423785005926",
+    "project_id": "reminderai-ec167",
+    "storage_bucket": "reminderai-ec167.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:423785005926:android:7cbde272c2c8c77afd3ea7",
+        "android_client_info": {
+          "package_name": "com.reminderapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJAwrRUlVniuDkfVnp8-XdQsQ_R11QBoU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
